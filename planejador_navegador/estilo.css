@@ -1,0 +1,15 @@
+:root{font-family:"Segoe UI",system-ui,sans-serif;color:#182337;background:#f3f5fa;line-height:1.5}
+*{box-sizing:border-box}body{margin:0}a{color:#3157a5;font-weight:650;text-decoration:none}a:hover{text-decoration:underline}
+header{background:#17243c;padding:17px 24px}header div,main{max-width:1080px;margin:auto}header a{color:#fff}main{padding:28px 24px 48px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(1.65rem,4vw,2.5rem);line-height:1.15}h2{font-size:1.3rem}h3{font-size:1.05rem;overflow-wrap:anywhere}
+.capa{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:30px;background:#e6ebfb;border-radius:18px}.capa p{margin-top:8px;color:#455776}
+.botao,button{display:inline-block;padding:10px 16px;border:1px solid transparent;border-radius:8px;font:inherit;font-weight:650;cursor:pointer;text-align:center;white-space:nowrap}.botao{background:#3459ad;color:white}.botao:hover{background:#274893;text-decoration:none}
+.cartoes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}.cartoes div,.agenda,.formulario{background:white;border:1px solid #e0e6f0;border-radius:14px}
+.cartoes div{padding:15px 18px}.cartoes span{color:#4b5b73}.cartoes strong{display:block;font-size:1.6rem}.cartoes small{font-size:.9rem;color:#52617a}
+.barra,.tarefa{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 20px}.tarefa{border-top:1px solid #e7ecf4}.tarefa>div:first-child{flex:1;min-width:0}
+.materia{color:#3157a5;font-weight:650;overflow-wrap:anywhere}.meta,.vazio{color:#52617a}.vazio{padding:36px 20px;border-top:1px solid #e7ecf4}
+.status{border-radius:20px;background:#fff1d3;color:#725010;font-size:.86rem;padding:4px 10px}.pronta{background:#dff5eb;color:#175b40}
+.acoes,.filtros,.campos{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.filtros{align-items:end}.contorno{background:#fff;color:#3157a5;border-color:#bac9e4}.contorno:hover{background:#edf2fc}.perigo{color:#9d2e38}.excluir{background:#9d2e38}
+label{display:grid;gap:5px;font-weight:650}input,select{font:inherit;color:inherit;background:white;border:1px solid #b8c5d9;border-radius:7px;padding:8px;max-width:100%}
+:focus-visible{outline:3px solid #5675c7;outline-offset:2px}.formulario{max-width:620px;margin:auto;padding:24px}.formulario h1{margin:12px 0 16px}.formulario form{display:grid;gap:16px;justify-items:start}.formulario form>label{width:100%}.formulario p{margin-bottom:16px}.erro{color:#9d2e38}
+@media(max-width:720px){main{padding:16px 12px}.capa,.barra{align-items:flex-start;flex-direction:column}.capa{padding:20px}.tarefa{flex-wrap:wrap}.tarefa .acoes{width:100%}.cartoes{gap:6px}.cartoes div{padding:8px}.cartoes strong{font-size:1.2rem}.cartoes span{font-size:.85rem}}
